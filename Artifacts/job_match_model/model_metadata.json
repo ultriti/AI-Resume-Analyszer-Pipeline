@@ -1,0 +1,26 @@
+{
+  "best_model_name": "LightGBM",
+  "svd_components": 100,
+  "num_features": 220,
+  "skills_vocab_size": 761,
+  "metrics": [
+    {
+      "Model": "LightGBM",
+      "MAE (%)": 3.098,
+      "RMSE (%)": 4.112,
+      "R2": 0.9641
+    },
+    {
+      "Model": "RandomForest",
+      "MAE (%)": 3.794,
+      "RMSE (%)": 5.0,
+      "R2": 0.9469
+    },
+    {
+      "Model": "Ridge",
+      "MAE (%)": 5.056,
+      "RMSE (%)": 6.421,
+      "R2": 0.9125
+    }
+  ]
+}
